@@ -1,0 +1,78 @@
+{
+  "agent_name": "アヤメ",
+  "discord": {
+    "check_interval_minutes": 60,
+    "dedicated_channel_name": "🍵茶所",
+    "enabled": false,
+    "health_channel_name": "📡イリス仮運用",
+    "mode": "rest-polling-via-ocha",
+    "public_channel_name": "💬客室雑談-jp-talk-room",
+    "gateway": {
+      "enabled": false,
+      "library": "discord.py",
+      "intents": [
+        "guilds",
+        "guild_messages",
+        "message_content",
+        "guild_voice_states"
+      ],
+      "immediate_min_priority": 90,
+      "token_source": "os_secret_store",
+      "fallback_poll_interval_minutes": 60
+    },
+    "voice": {
+      "enabled": false,
+      "mode": "join_on_owner_command",
+      "require_owner_command_to_join": true,
+      "announce_listening_state": true,
+      "record_audio": false,
+      "save_transcripts": false,
+      "local_stt": true,
+      "local_tts": true,
+      "allow_barge_in": true,
+      "auto_leave_after_owner_leaves_minutes": 5
+    }
+  },
+  "llm": {
+    "base_url": "http://127.0.0.1:11434",
+    "model": "qwen3:4b-instruct-2507-q4_K_M",
+    "provider": "ollama"
+  },
+  "minecraft": {
+    "bot_name": "Ayame",
+    "edition": "java",
+    "enabled": false,
+    "server_host": "127.0.0.1",
+    "server_port": 25566
+  },
+  "owner_name": "四季",
+  "safety": {
+    "allow_public_server_bots": false,
+    "allow_steam_account_automation": false,
+    "require_approval_for_delete": true,
+    "require_approval_for_external_send": true,
+    "require_approval_for_purchase": true
+  },
+  "timezone": "Asia/Tokyo",
+  "external_ai_consultants": {
+    "enabled": false,
+    "mode": "ask_owner_before_each_share",
+    "providers": {
+      "openai_chatgpt": {
+        "enabled": false,
+        "connection": "browser_or_api"
+      },
+      "google_gemini": {
+        "enabled": false,
+        "connection": "browser_or_api"
+      },
+      "anthropic_claude": {
+        "enabled": false,
+        "connection": "browser_or_api"
+      }
+    },
+    "share_only_owner_approved_design_and_code": true,
+    "never_share_secrets_or_private_conversations": true
+  },
+  "framework_name": "イリス・オートマトン"
+}

@@ -1,0 +1,7 @@
+config.local.json
+data/
+*.sqlite*
+*.db
+*.log
+__pycache__/
+*token*

@@ -1,0 +1,10 @@
+{
+  "description": "アヤメ ペットギミック MA Parameters 定義。OSCで触るパラメータは internal/autoRename を付けないこと（名前が変わるとOSCで届かない）。",
+  "parameters": [
+    {"name": "AyameCamYaw",   "type": "Float", "synced": false, "saved": false, "default": 0, "range": [-1, 1], "internal": false, "autoRename": false, "osc": "/avatar/parameters/AyameCamYaw",   "note": "カメラ左右 -1..1 -> ±180°。Animator Onlyにしない（OSC到達のため）"},
+    {"name": "AyameCamPitch", "type": "Float", "synced": false, "saved": false, "default": 0, "range": [-1, 1], "internal": false, "autoRename": false, "osc": "/avatar/parameters/AyameCamPitch", "note": "カメラ上下 -1..1 -> ±60°。Animator Onlyにしない（OSC到達のため）"},
+    {"name": "AyamePetMode",  "type": "Int",   "synced": true,  "saved": false, "default": 0, "values": {"0": "追従", "1": "先行固定", "2": "帰還"}, "internal": false, "autoRename": false, "osc": "/avatar/parameters/AyamePetMode"},
+    {"name": "AyamePetVisible", "type": "Bool", "synced": true,  "saved": false, "default": true,  "optional": true, "note": "ペット表示切替（メニュー）"},
+    {"name": "AyameViewOn",     "type": "Bool", "synced": false, "saved": false, "default": false, "optional": true, "note": "デスクトップ表示（視界＋ミニマップ）オン/オフ"}
+  ]
+}
